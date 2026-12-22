@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 무엇을 만드나 | [[서비스 분담]] | [TMI 기획서](https://github.com/encore-ai-campus/mlo-03-p3-team3/blob/develop/docs/planning/tmi-service-spec.md) |
 | 관리자 페이지에 무엇을 보여주나 | [[관리자 페이지]] | [12/18 회의록 §6](https://github.com/encore-ai-campus/mlo-03-p3-team3/blob/develop/meetings/2026-12-18.md) |
+| 검색이 얼마나 빨라야 하나 | [[검색 성능 요구사항]] | `backend/app/modules/search` |
 | 개발 환경과 검사 | [[개발 시작하기]] | [공통 개발 규칙](https://github.com/encore-ai-campus/mlo-03-p3-team3/blob/develop/docs/development-guide.md) |
 | 이슈·PR 라벨 | [[라벨 가이드]] | [개발 가이드 · GitHub 라벨](https://github.com/encore-ai-campus/mlo-03-p3-team3/blob/develop/docs/development-guide.md#github-라벨) |
 | 배포·Blue/Green·버전 | [[배포와 버전 관리]] | [개발 가이드 · 배포와 버전 관리](https://github.com/encore-ai-campus/mlo-03-p3-team3/blob/develop/docs/development-guide.md#배포와-버전-관리) |
