@@ -22,3 +22,9 @@
 - GitHub Actions CI(ruff·pytest·ESLint·Vitest·build), Jenkins Blue/Green 배포
 - 시스템 모니터링: Prometheus·Loki·Alloy·Grafana (관리자 페이지와 분리)
 - 릴리스는 main 병합 시 `vX.Y.Z` 태그로 기록 → [Releases](https://github.com/encore-ai-campus/mlo-03-p3-team3/releases)
+
+## 최근 작업 요약 (2026-12-22)
+
+- **검색 성능 측정**: 처리량 상한 초당 약 3.2건, 병목은 MariaDB CPU → [[검색 성능 요구사항]]
+- **데이터 이관**: 수집 데이터(가명 계정 `bs_*` 약 1.6만, 사진 게시물 1.8만, 영상 2.4천, 프로필)를 운영 DB·스토리지에 반영. 필터링에서 걸러진 데이터는 넣지 않음
+- **후속 이슈**: 검색 [#142](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/142)·[#143](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/143)·[#144](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/144)·[#147](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/147)·[#148](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/148), DB 사양 [#145](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/145), 프로필 사진 표시 [#146](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/146)
