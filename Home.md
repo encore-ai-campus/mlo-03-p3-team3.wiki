@@ -27,5 +27,5 @@
 
 - **검색 부하 테스트**: 최대 처리량이 초당 3.2건에서 25건으로 증가(ES, 확인한 값). 같은 조건의 MariaDB는 약 12.5건 → [[검색 성능 요구사항]]
 - **검색 멈춤 해결**: 24명 이상이 동시에 검색하면 30초씩 멈추던 문제를 v0.11.0에서 수정([#209](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/209))
-- **남은 일**: 새 글을 ES에 자동 반영([#144](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/144)), 요청 55건 이상이 몰릴 때의 멈춤([#216](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/216))
+- **남은 일**: ELK 전환과 새 글 자동 반영([#144](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/144)), 요청 55건 이상이 몰릴 때의 멈춤([#216](https://github.com/encore-ai-campus/mlo-03-p3-team3/issues/216))
 - **데이터 이관(12-22)**: 수집 데이터(가명 계정 `bs_*` 약 1.6만, 사진 게시물 1.8만, 영상 2.4천, 프로필)를 운영 DB·스토리지에 반영. 필터링에서 걸러진 데이터는 넣지 않음
